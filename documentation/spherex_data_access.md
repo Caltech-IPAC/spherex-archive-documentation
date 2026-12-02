@@ -150,8 +150,9 @@ For Python access to IRSA’s VO-compliant [API services](#apis), we recommend t
 IRSA’s [Python Tutorial Notebooks: SPHEREx](https://caltech-ipac.github.io/irsa-tutorials/spherex) contain many examples of how to access and analyze SPHEREx data.
 For example:
 
-- The notebook titled [Introduction to SPHEREx Spectral Images](https://caltech-ipac.github.io/irsa-tutorials/spherex-intro/) shows how to use the Astroquery library to execute an IVOA Simple Image Access (SIA2) query for SPHEREx spectral images that cover the specified coordinates and collection.
-- The notebook titled [Download a collection of SPHEREx Spectral Image cutouts as a multi-extension FITS file](https://caltech-ipac.github.io/irsa-tutorials/spherex-cutouts/#id-5-query-irsa-for-a-list-of-cutouts-that-satisfy-the-criteria-specified-above) demonstrates how to use the PyVO library to execute an IVOA Table Access Protocol (TAP) query for SPHEREx spectral images that cover the specified coordinates and match the specified bandpass.
+- [Introduction to SPHEREx Spectral Images](https://caltech-ipac.github.io/irsa-tutorials/spherex-intro/) shows how to use the Astroquery library to execute an IVOA Simple Image Access (SIA2) query for SPHEREx Spectral Images that cover the specified coordinates and collection.
+- [SPHEREx Standalone Spectrophotometry Tool](https://caltech-ipac.github.io/irsa-tutorials/spherex-spectrophotometry-tool/) runs forced photometry on SPHEREx Spectral Images at the specified coordinates to build a 0.75–5 µm spectrum.
+- [SPHEREx Source Discovery Tool](https://caltech-ipac.github.io/irsa-tutorials/spherex-source-discovery-tool-demo/) demonstrates how to use the included Python package to discover, extract, and visualize sources from SPHEREx Spectral Images.
 
 :::{note}
 SPHEREx data are ingested on a weekly basis.
@@ -163,6 +164,16 @@ Availability via SIA2 will lag on the order of a day.
 ## SPHEREx Data Explorer
 
 Users who prefer an interactive graphical user interface (GUI) for specifying search constraints, submitting queries, and visualizing the results should consider the [SPHEREx Data Explorer](https://irsa.ipac.caltech.edu/applications/spherex), which includes its own context-sensitive help.
+Tools available there include:
+
+- Spectral Image Search
+- Spectrophotometry Tool
+- Mosaic Tool
+- Results visualization
+
+:::{tip}
+Users can also run the Spectrophotometry Tool locally or on [](#fornax) with the Python notebook [SPHEREx Standalone Spectrophotometry Tool](https://caltech-ipac.github.io/irsa-tutorials/spherex-spectrophotometry-tool/).
+:::
 
 (fornax)=
 ## Fornax
@@ -175,5 +186,7 @@ Users can:
 - Explore and analyze SPHEREx Spectral Images and All-Sky Cubes using Python.
 - Combine SPHEREx data with observations from other missions and surveys.
 - Develop and share reproducible analysis workflows in Jupyter notebooks.
+
+Example Python notebooks are pre-loaded in users' home directories under `~/fornax-notebooks/`, including IRSA’s [SPHEREx tutorials](https://caltech-ipac.github.io/irsa-tutorials/spherex) and the cross-mission [Fornax demo notebooks](https://nasa-fornax.github.io/fornax-demo-notebooks/).
 
 See the [Fornax Quick Start Guide](https://docs.fornax.sciencecloud.nasa.gov/quick-start/) to get started.
